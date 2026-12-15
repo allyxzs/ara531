@@ -1,0 +1,18 @@
+{
+  "pets": [
+    {"nome": "Bento", "especie": "cachorro", "raca": "Vira-lata caramelo",
+     "nascimento": "2024-03-10", "peso_kg": 12.4, "castrado": true,
+     "vacinas": [
+       {"nome": "V10", "aplicada": "2026-01-20"},
+       {"nome": "Antirrábica", "aplicada": "2026-01-20"},
+       {"nome": "Giárdia", "aplicada": "2025-11-02"},
+       {"nome": "Gripe canina", "aplicada": "2025-12-28"}],
+     "vermifugo": "2026-10-05", "antipulgas": "2026-11-18"},
+    {"nome": "Luna", "especie": "gato", "raca": "SRD tigrada",
+     "nascimento": "2025-06-01", "peso_kg": 3.8, "castrado": true,
+     "vacinas": [
+       {"nome": "V5", "aplicada": "2026-06-10"},
+       {"nome": "Antirrábica", "aplicada": "2025-09-15"}],
+     "vermifugo": "2026-09-20", "antipulgas": "2026-12-01"}
+  ]
+}
