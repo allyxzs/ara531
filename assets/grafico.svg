@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="354" viewBox="0 0 820 354" font-family="Georgia, serif">
+<rect width="820" height="354" fill="#fdf6e3"/>
+<text x="30" y="42" font-size="24" fill="#5b3a1e">ARA 531 · Pets — dias até o reforço</text>
+<text x="30" y="66" font-size="14" fill="#8a6d4b">carteirinha em 2026-12-15 · barra para a esquerda = vencida</text>
+<line x1="430" y1="80" x2="430" y2="338" stroke="#5b3a1e" stroke-width="2"/>
+<text x="30" y="112" font-size="15" fill="#3c2a18">Luna · Antirrábica</text>
+<rect x="260" y="96" width="170" height="20" rx="4" fill="#b3402e"/>
+<text x="252" y="112" font-size="14" text-anchor="end" fill="#3c2a18">-91 d</text>
+<text x="30" y="156" font-size="15" fill="#3c2a18">Bento · Giárdia</text>
+<rect x="350" y="140" width="80" height="20" rx="4" fill="#b3402e"/>
+<text x="342" y="156" font-size="14" text-anchor="end" fill="#3c2a18">-43 d</text>
+<text x="30" y="200" font-size="15" fill="#3c2a18">Bento · Gripe canina</text>
+<rect x="430" y="184" width="24" height="20" rx="4" fill="#d9932c"/>
+<text x="462" y="200" font-size="14" text-anchor="start" fill="#3c2a18">13 d</text>
+<text x="30" y="244" font-size="15" fill="#3c2a18">Bento · V10</text>
+<rect x="430" y="228" width="67" height="20" rx="4" fill="#4d7c4d"/>
+<text x="505" y="244" font-size="14" text-anchor="start" fill="#3c2a18">36 d</text>
+<text x="30" y="288" font-size="15" fill="#3c2a18">Bento · Antirrábica</text>
+<rect x="430" y="272" width="67" height="20" rx="4" fill="#4d7c4d"/>
+<text x="505" y="288" font-size="14" text-anchor="start" fill="#3c2a18">36 d</text>
+<text x="30" y="332" font-size="15" fill="#3c2a18">Luna · V5</text>
+<rect x="430" y="316" width="330" height="20" rx="4" fill="#4d7c4d"/>
+<text x="768" y="332" font-size="14" text-anchor="start" fill="#3c2a18">177 d</text>
+</svg>
